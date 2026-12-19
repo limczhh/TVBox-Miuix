@@ -1,0 +1,39 @@
+# Gradle & Build
+.gradle/
+**/build/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+out/
+bin/
+gen/
+captures/
+
+# Local configuration & IDE
+local.properties
+.idea/
+*.iml
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+
+# Signing & Secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+signing.properties
+
+# Artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+

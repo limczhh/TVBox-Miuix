@@ -1,0 +1,305 @@
+﻿<resources>
+    <string name="home_tab">首页</string>
+    <string name="mine_tab">我的</string>
+    <string name="search_action">搜索</string>
+    <string name="fast_search_action">快速搜索</string>
+    <string name="search_input_placeholder">输入片名或关键词</string>
+    <string name="search_idle_title">搜索站源内容</string>
+    <string name="search_idle_message">输入关键词后，会并行查询配置中开启搜索的站源。</string>
+    <string name="search_empty_title">没有搜索结果</string>
+    <string name="search_empty_message">没有站源返回匹配内容。</string>
+    <string name="search_empty_with_failures">没有结果，且有 %1$d 个站源请求失败。</string>
+    <string name="search_error_title">搜索失败</string>
+    <string name="search_partial_warning">部分站源请求失败：%1$d 个</string>
+    <string name="search_history_title">搜索历史</string>
+    <string name="search_history_clear">清空搜索历史</string>
+    <string name="search_clear_input">清除输入</string>
+    <string name="search_hot_title">热门搜索</string>
+    <string name="search_suggestion_title">猜你想搜</string>
+    <string name="detail_title">详情</string>
+    <string name="detail_source_title">详情站源</string>
+    <string name="detail_error_title">详情加载失败</string>
+    <string name="detail_no_episodes_title">没有可播放剧集</string>
+    <string name="detail_no_episodes_message">站源返回了详情，但没有返回播放线路或剧集。</string>
+    <string name="detail_description_title">简介</string>
+    <string name="detail_actor_title">演员</string>
+    <string name="detail_director_title">导演</string>
+    <string name="detail_add_favorite">加入收藏</string>
+    <string name="detail_remove_favorite">取消收藏</string>
+    <string name="detail_playback_title">解析：%1$s</string>
+    <string name="detail_playback_error_title">播放地址解析失败</string>
+    <string name="live_source_title">直播源</string>
+    <string name="live_error_title">直播源加载失败</string>
+    <string name="live_empty_title">暂无直播频道</string>
+    <string name="live_empty_message">直播源没有返回可展示的频道。</string>
+    <string name="live_playback_title">直播：%1$s</string>
+    <string name="player_title">播放器</string>
+    <string name="player_loading">正在解析播放地址…</string>
+    <string name="player_waiting">等待播放器</string>
+    <string name="player_web_parsing">正在嗅探网页播放地址</string>
+    <string name="player_preparing">正在准备播放</string>
+    <string name="player_playing">正在播放</string>
+    <string name="player_paused">已暂停</string>
+    <string name="player_previous_episode">上一集</string>
+    <string name="player_next_episode">下一集</string>
+    <string name="player_episode_selection">选择剧集</string>
+    <string name="player_video_track_title">视频轨道</string>
+    <string name="player_set_opening">将当前位置设为片头结束</string>
+    <string name="player_set_credits">将当前位置设为片尾开始</string>
+    <string name="player_reset_skip">清除片头片尾设置</string>
+    <string name="detail_resume_playback">继续观看</string>
+    <string name="detail_order_normal">剧集正序</string>
+    <string name="detail_order_reverse">剧集倒序</string>
+    <string name="player_opening_minus">片头减少 5 秒</string>
+    <string name="player_opening_plus">片头增加 5 秒</string>
+    <string name="player_credits_minus">片尾减少 5 秒</string>
+    <string name="player_credits_plus">片尾增加 5 秒</string>
+    <string name="detail_quick_search">搜索同名内容</string>
+    <string name="search_filter_source">结果来源</string>
+    <string name="search_filter_all">全部站源</string>
+    <string name="search_retry_failed">重试失败站源</string>
+    <string name="search_retrying">正在重试…</string>
+    <string name="search_load_more">加载该站源更多结果</string>
+    <string name="search_loading_more">正在加载更多…</string>
+    <string name="search_more_retry">加载失败，点击重试</string>
+    <string name="player_line_selection">播放线路</string>
+    <string name="player_ended">播放结束</string>
+    <string name="player_error">播放器无法打开该地址</string>
+    <string name="player_failure_diagnostics_title">失败诊断</string>
+    <string name="player_external_started">已交给外部播放器</string>
+    <string name="player_external_unavailable">没有可用的外部播放器</string>
+    <string name="player_quality_title">播放线路</string>
+    <string name="player_speed_title">播放速度</string>
+    <string name="player_speed_value">%1$.2fx</string>
+    <string name="player_subtitle_title">字幕轨道</string>
+    <string name="player_subtitle_off">关闭字幕</string>
+    <string name="player_subtitle_pick">导入本地字幕</string>
+    <string name="player_audio_track_title">内嵌音轨</string>
+    <string name="player_audio_track_value">音轨 %1$d</string>
+    <string name="player_embedded_subtitle_title">内嵌字幕</string>
+    <string name="player_embedded_subtitle_value">字幕 %1$d</string>
+    <string name="player_spider_danmu_search">打开站点弹幕搜索</string>
+    <string name="player_play_action">继续播放</string>
+    <string name="player_pause_action">暂停播放</string>
+    <string name="mine_history">历史</string>
+    <string name="mine_favorites">收藏</string>
+    <string name="mine_live">直播</string>
+    <string name="mine_storage">云盘</string>
+    <string name="mine_apps">应用</string>
+    <string name="mine_settings">设置</string>
+    <string name="history_empty_title">暂无历史记录</string>
+    <string name="history_empty_message">播放过的站源剧集会记录在这里。</string>
+    <string name="favorites_empty_title">暂无收藏记录</string>
+    <string name="favorites_empty_message">在详情页加入收藏后，会显示在这里。</string>
+    <string name="library_delete_mode">删除模式</string>
+    <string name="library_delete_hint">点击此项删除</string>
+    <string name="library_clear">清空列表</string>
+    <string name="library_clear_message">确定清空“%1$s”吗？此操作不可撤销。</string>
+    <string name="settings_title">设置</string>
+    <string name="back_action">返回</string>
+    <string name="settings_group_home">配置与首页</string>
+    <string name="settings_config_url">配置地址</string>
+    <string name="settings_config_history">配置历史</string>
+    <string name="settings_vod_history">点播地址历史</string>
+    <string name="settings_live_history">直播地址历史</string>
+    <string name="settings_epg_history">EPG 历史</string>
+    <string name="settings_history_delete">删除历史地址</string>
+    <string name="settings_config_pick_vod">从文件导入点播配置</string>
+    <string name="settings_config_pick_live">从文件导入直播配置</string>
+    <string name="settings_home_source">首页站源</string>
+    <string name="settings_next_entry">下次进入</string>
+    <string name="settings_recommend">首页推荐</string>
+    <string name="settings_group_search">搜索</string>
+    <string name="settings_search_sources">搜索站源</string>
+    <string name="settings_search_sources_summary">已选择 %1$d/%2$d 个可搜索站源</string>
+    <string name="settings_search_sources_unavailable">当前配置没有可搜索的站源。</string>
+    <string name="settings_group_playback">播放与弹幕</string>
+    <string name="settings_player">播放器</string>
+    <string name="settings_background_play">后台播放</string>
+    <string name="settings_ijk_decoder">IJK 解码方式</string>
+    <string name="settings_ad_removal">去广告</string>
+    <string name="settings_danmu">弹幕</string>
+    <string name="settings_danmu_api">弹幕地址</string>
+    <string name="settings_scale">画面缩放</string>
+    <string name="settings_preview">窗口预览</string>
+    <string name="settings_group_network">解析与网络</string>
+    <string name="settings_render">渲染方式</string>
+    <string name="settings_auto_switch_line">自动换线</string>
+    <string name="settings_webview">嗅探 WebView</string>
+    <string name="settings_dns">安全 DNS</string>
+    <string name="settings_remote_control">局域网控制</string>
+    <string name="settings_remote_control_summary">通过配对令牌从同一局域网发送搜索、播放和配置动作</string>
+    <string name="remote_control_title">局域网控制</string>
+    <string name="remote_control_group_control">服务</string>
+    <string name="remote_control_enabled">启用局域网控制</string>
+    <string name="remote_control_enabled_summary">默认关闭；开启后仅接受带配对令牌的控制请求。</string>
+    <string name="remote_control_status">服务状态</string>
+    <string name="remote_control_status_stopped">已停止</string>
+    <string name="remote_control_status_running">正在同一局域网监听</string>
+    <string name="remote_control_status_no_address">服务已启动，但当前未发现可用的局域网 IPv4 地址。</string>
+    <string name="remote_control_status_error">服务无法启动，请检查网络或端口占用后重试。</string>
+    <string name="remote_control_group_pairing">配对</string>
+    <string name="remote_control_token">配对令牌</string>
+    <string name="remote_control_token_unavailable">先启用局域网控制以生成配对令牌</string>
+    <string name="remote_control_token_copied">配对令牌已复制</string>
+    <string name="remote_control_rotate_token">重新生成配对令牌</string>
+    <string name="remote_control_rotate_token_summary">会立即使所有已配对客户端失效。</string>
+    <string name="remote_control_rotate_token_message">重新生成后，旧令牌将立即失效。需要在所有客户端重新配对。</string>
+    <string name="remote_control_rotate_token_action">重新生成</string>
+    <string name="remote_control_group_address">连接地址</string>
+    <string name="remote_control_address">局域网地址</string>
+    <string name="remote_control_address_unavailable">服务启动并连接到局域网后，会在这里显示可访问地址。</string>
+    <string name="remote_control_address_copied">局域网地址已复制</string>
+    <string name="remote_control_group_scope">安全范围</string>
+    <string name="remote_control_scope_title">仅提供受限控制接口</string>
+    <string name="remote_control_scope_summary">仅支持搜索、推送播放、点播配置、直播配置和弹幕地址。请求必须使用 Bearer 或 X-TVBox-Token 配对令牌；不提供旧版的文件浏览、上传、DNS、缓存或通用代理接口。</string>
+    <string name="settings_group_history">历史</string>
+    <string name="settings_history_merge">历史合并</string>
+    <string name="settings_history_record">历史记录</string>
+    <string name="settings_group_appearance">外观</string>
+    <string name="settings_wallpaper_change">换张壁纸</string>
+    <string name="settings_wallpaper_reset">重置壁纸</string>
+    <string name="settings_group_maintenance">缓存与应用</string>
+    <string name="settings_ijk_cache">IJK 缓存</string>
+    <string name="settings_clear_cache">清空缓存</string>
+    <string name="settings_backup">数据备份</string>
+    <string name="settings_restore">恢复备份</string>
+    <string name="settings_update">检查更新</string>
+    <string name="settings_update_summary">下载并校验 APK 后交给系统安装器</string>
+    <string name="settings_backup_action">导出文件</string>
+    <string name="settings_restore_action">选择文件</string>
+    <string name="settings_about">关于</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_confirm">确认</string>
+    <string name="dialog_default">默认</string>
+    <string name="dialog_ok">知道了</string>
+    <string name="home_search_unavailable_title">搜索</string>
+    <string name="home_search_unavailable_message">搜索功能尚未接入，当前页面仅用于 UI 验证。</string>
+    <string name="home_source_unconfigured">未配置站源</string>
+    <string name="home_douban_title">豆瓣热播</string>
+    <string name="home_network_error">豆瓣推荐加载失败，请检查网络后重试。</string>
+    <string name="home_empty_no_source_title">还没有可显示的首页内容</string>
+    <string name="home_empty_no_source_message">TVBox Miuix 的首页内容来自当前站源。请先配置地址，接入数据后这里会显示分类和推荐内容。</string>
+    <string name="home_empty_no_results_title">当前分类暂无内容</string>
+    <string name="home_empty_no_results_message">站源没有返回可展示的条目，或该分类尚未加载。</string>
+    <string name="home_open_settings">去配置站源</string>
+    <string name="home_loading_title">正在加载首页</string>
+    <string name="home_loading_message">正在等待站源数据。</string>
+    <string name="home_error_title">首页加载失败</string>
+    <string name="home_retry">重试</string>
+    <string name="home_back_to_top">回到顶部</string>
+    <string name="home_filter_unset">不限制</string>
+    <string name="home_filter_clear">清除全部筛选</string>
+    <string name="home_filter_title">筛选</string>
+    <string name="home_filter_summary">按站源提供的条件筛选当前分类</string>
+    <string name="live_selected">已选</string>
+    <string name="live_play_action">播放此频道</string>
+    <string name="live_locked_title">受保护的分组</string>
+    <string name="live_locked_message">输入密码后显示该分组的频道。</string>
+    <string name="live_password_summary">该直播分组需要密码才能访问。</string>
+    <string name="live_password_placeholder">分组密码</string>
+    <string name="live_password_error">密码错误，请重试。</string>
+    <string name="settings_live_cross_group">直播跨分组换台（跳过加锁分组）</string>
+    <string name="settings_live_reverse">反转直播换台顺序</string>
+    <string name="player_previous_channel">上一频道</string>
+    <string name="player_next_channel">下一频道</string>
+    <string name="settings_live_timeout">直播缓冲超时换线</string>
+    <string name="settings_live_timeout_off">关闭</string>
+    <string name="live_epg_refresh">刷新节目单</string>
+    <string name="live_epg_title">%1$s 节目单</string>
+    <string name="live_epg_idle">选择频道后加载节目单</string>
+    <string name="live_epg_loading">正在加载节目单</string>
+    <string name="live_epg_empty">当前频道暂无节目单</string>
+    <string name="live_epg_count">共 %1$d 个节目</string>
+    <string name="live_epg_play_live">播放直播</string>
+    <string name="live_epg_on_air">正在播出</string>
+    <string name="live_catchup_action">回看</string>
+    <string name="live_epg_date_title">节目日期</string>
+    <string name="live_line_title">播放线路</string>
+    <string name="folder_title">目录</string>
+    <string name="folder_empty_title">目录为空</string>
+    <string name="folder_empty_message">该目录暂时没有内容。</string>
+    <string name="folder_more_error">已保留当前内容，请重试加载下一页。</string>
+    <string name="folder_error_title">目录加载失败</string>
+    <string name="settings_config_url_summary">输入配置地址</string>
+    <string name="settings_config_loading">正在加载配置…</string>
+    <string name="settings_config_loaded">已加载 %1$d 个站点、%2$d 个解析器、%3$d 个直播组</string>
+    <string name="settings_config_load_failed">配置加载失败：%1$s</string>
+    <string name="settings_config_url_dialog_summary">TVBox Miuix 将点播、直播和 EPG 地址分别编辑；EPG 留空时使用直播配置中的地址</string>
+    <string name="settings_vod_url_placeholder">点播配置地址</string>
+    <string name="settings_live_url_placeholder">直播配置地址</string>
+    <string name="settings_epg_url_placeholder">EPG 地址（可选）</string>
+    <string name="settings_config_history_message">暂无已保存的配置地址。</string>
+    <string name="settings_vod_history_message">暂无已保存的点播地址。</string>
+    <string name="settings_live_history_message">暂无已保存的直播地址。</string>
+    <string name="settings_epg_history_message">暂无已保存的 EPG 地址。</string>
+    <string name="settings_config_pick_file_summary">使用系统文件选择器，支持本地 JSON/text 文件</string>
+    <string name="settings_home_source_message">暂无可选站源，请先保存并加载点播配置。</string>
+    <string name="settings_danmu_api_summary">输入弹幕接口地址；当前仅保留本次页面预览</string>
+    <string name="settings_danmu_api_placeholder">弹幕地址</string>
+    <string name="settings_wallpaper_change_message">壁纸下载与替换功能尚未接入。</string>
+    <string name="settings_wallpaper_reset_message">壁纸重置功能尚未接入。</string>
+    <string name="settings_clear_cache_message">清理页面、海报、扩展和 Spider 运行时缓存；不会删除配置、历史或收藏。</string>
+    <string name="settings_backup_message">导出当前配置、设置、配置历史、搜索历史、观看历史、收藏和云盘配置。备份文件可能包含配置地址与云盘凭据，请妥善保管。</string>
+    <string name="settings_restore_message">从 TVBox Miuix JSON 备份恢复配置、设置、搜索历史、观看历史、收藏和云盘配置。当前数据会被替换。</string>
+    <string name="settings_about_message">TVBox Miuix 已接入配置、站源解析、Spider、Live/EPG、历史收藏、播放器和 Miuix Compose 页面；仍有原生播放器与设备回归能力在迁移。</string>
+    <string name="player_ijk_fallback_title">IJK 播放</string>
+    <string name="player_ijk_fallback_summary">使用已打包的 IJK native 播放器（ijkffmpeg / ijksdl / ijkplayer）</string>
+
+    <string-array name="settings_next_entry_options">
+        <item>点播</item>
+        <item>直播</item>
+    </string-array>
+    <string-array name="settings_recommend_options">
+        <item>豆瓣热播</item>
+        <item>站点推荐</item>
+        <item>观看历史</item>
+    </string-array>
+    <string-array name="settings_player_options">
+        <item>IJK 播放</item>
+        <item>EXO 播放</item>
+        <item>系统外部播放器</item>
+        <item>MX Player</item>
+        <item>Reex Player</item>
+        <item>Kodi</item>
+    </string-array>
+    <string-array name="settings_background_play_options">
+        <item>关闭</item>
+        <item>后台播放</item>
+        <item>画中画</item>
+    </string-array>
+    <string-array name="settings_ijk_decoder_options">
+        <item>软解码</item>
+        <item>硬解码</item>
+    </string-array>
+    <string-array name="settings_scale_options">
+        <item>默认</item>
+        <item>16:9</item>
+        <item>4:3</item>
+        <item>填充</item>
+        <item>原始</item>
+        <item>裁剪</item>
+    </string-array>
+    <string-array name="settings_render_options">
+        <item>TextureView</item>
+        <item>SurfaceView</item>
+    </string-array>
+    <string-array name="settings_webview_options">
+        <item>系统自带</item>
+        <item>XWalkView</item>
+    </string-array>
+    <string-array name="settings_history_record_options">
+        <item>30 条</item>
+        <item>50 条</item>
+        <item>100 条</item>
+    </string-array>
+    <string-array name="settings_dns_options">
+        <item>关闭</item>
+        <item>腾讯</item>
+        <item>阿里</item>
+        <item>360</item>
+        <item>Google</item>
+        <item>AdGuard</item>
+        <item>Quad9</item>
+    </string-array>
+</resources>
